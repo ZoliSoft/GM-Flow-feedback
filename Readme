@@ -1,8 +1,8 @@
-# GM-Flow — Feedback
+# GM-Flow - Feedback
 
-This is where bug reports and feature requests for **GM-Flow** are collected during the beta.
+This is where bug reports and feature requests for GM-Flow are collected during the beta.
 
-**GM-Flow** is an offline desktop application for prepping and running tabletop RPG campaigns, in any
+GM-Flow is an offline desktop application for prepping and running tabletop RPG campaigns, in any
 system rather than just 5e. It lives at https://zolisoft.itch.io/gm-flow.
 
 ---
@@ -17,14 +17,14 @@ Before you write one up, it is worth to see whether it is already known.
 [scanning the open issues]
 (https://github.com/ZoliSoft/GM-Flow-feedback/issues)
 
-If it is, adding a comment saying you hit it too is genuinely useful — it tells me how many people are affected.
+If it is, adding a comment saying you hit it too is genuinely useful - it tells me how many people are affected.
 
 The template asks for a few things. The ones that matter most:
 
 - What you expected to happen, and what happened instead. These are two different sentences and I need
   both.
 - The steps that got you there, as far as you can remember them. "I am not sure how I got into this
-  state" is a legitimate answer — say that rather than skipping the report.
+  state" is a legitimate answer - say that rather than skipping the report.
 - The diagnostics. There is a "Copy diagnostics" button in the app under About. It puts version, OS,
   and the last 200 log lines on your clipboard. Paste that into the report.
 - Your itch username, so I can match the report to your build.
@@ -33,7 +33,7 @@ The template asks for a few things. The ones that matter most:
 
 This repository is public, and so is anything you post in it. The diagnostics text includes the file paths
 where GM-Flow keeps its data, and on Windows those paths contain your computers account name. If that name
-is your real name and you would rather it not be on a public page, edit those lines out before posting —
+is your real name and you would rather it not be on a public page, edit those lines out before posting -
 the rest of the paste is still useful without them.
 
 Do not paste anything else you would not want public: campaign notes, player names, screenshots with
@@ -43,8 +43,8 @@ personal information in them.
 
 ## Requesting a feature
 
-Use the **Feature request** template. Say what you are trying to do and why the current way does not work,
-rather than describing a solution — the underlying problem is more useful to me than a specific fix, and
+Use the Feature request template. Say what you are trying to do and why the current way does not work,
+rather than describing a solution - the underlying problem is more useful to me than a specific fix, and
 often there is a better answer than the one either of us thought of first.
 
 Nothing here is a commitment. During the beta I am deliberately letting what testers actually ask for
@@ -56,7 +56,7 @@ come up repeatedly.
 ## The "I got confused" report
 
 If something took you more than a minute to find, or you could not work out what a screen was for, that is
-worth reporting even though nothing is broken. File it as a bug and say you were confused — it gets the
+worth reporting even though nothing is broken. File it as a bug and say you were confused - it gets the
 `confusion` label.
 
 This is the most valuable kind of report and the one people skip. I already know how the app works, which
@@ -68,30 +68,28 @@ means I am the worst possible judge of whether it is obvious.
 
 Severity, applied by me during triage:
 
-| Label | Meaning |
-|---|---|
-| `P0` | Data loss, crash, or blocked from using the app. Fix before anything else. |
-| `P1` | A core workflow is broken with no acceptable workaround. |
-| `P2` | Wrong or awkward, but there is a workaround. |
-| `P3` | Cosmetic, or a nice-to-have. |
+Label | Meaning
+  `P0` | Data loss, crash, or blocked from using the app. Fix before anything else.
+  `P1` | A core workflow is broken with no acceptable workaround.
+  `P2` | Wrong or awkward, but there is a workaround.
+  `P3` | Cosmetic, or a nice-to-have.
 
 Others you will see:
 
-| Label | Meaning |
-|---|---|
-| `confusion` | Something could not be found or understood. |
-| `feature-request` | Does not exist yet. |
-| `needs-info` | I need steps or diagnostics from you before I can go further. |
-| `fixed-in-next-build` | Fixed, but not yet in a build you have. |
+Label | Meaning
+  `confusion`           | Something could not be found or understood.
+  `feature-request`     | Does not exist yet.
+  `needs-info`          | I need steps or diagnostics from you before I can go further.
+  `fixed-in-next-build` | Fixed, but not yet in a build you have.
 
 ---
 
 ## What to expect from me
 
-- **Triaged within 48 hours.** Every report gets read and answered, even when the answer is 'reproduced,
+- Triaged as soon as possible - typically within 48h. Every report gets read and answered, even when the answer is 'reproduced,
   this is a P1, it goes in the next patch.'
-- **A patch build every one to two weeks** during the beta.
-- **A comment on your issue when the fix ships**, naming the version it landed in.
+- A patch build every one to two weeks during the beta.
+- A comment on your issue when the fix ships, naming the version it landed in.
 
 If something has gone quiet for more than a few days, say so on the thread. It means I missed it.
 
@@ -99,9 +97,9 @@ If something has gone quiet for more than a few days, say so on the thread. It m
 
 ## Things this repository is not
 
-- **Not the source code.** GM-Flow is closed source; this repository holds issues only.
-- **Not a support channel for other tools.**
-- **Not the only way to reach me.** If opening a GitHub account is more friction than you want, the comments
+- Not the source code. GM-Flow is closed source; this repository holds issues only.
+- Not a support channel for other tools.
+- Not the only way to reach me. If opening a GitHub account is more friction than you want, the comments
   on the itch page work fine. I read both. Reports here are easier for me to track, but a report in the
   wrong place beats no report at all.
 
@@ -110,4 +108,4 @@ If something has gone quiet for more than a few days, say so on the thread. It m
 ## Pull requests
 
 This repository takes issues only. There is no code here to change, so pull requests will be closed
-unread — please open an issue instead.
+unread - please open an issue instead.
